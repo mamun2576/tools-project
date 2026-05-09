@@ -1,0 +1,155 @@
+body{
+    font-family:Arial;
+    margin:0;
+    background:#f4f6fb;
+}
+
+.navbar{
+    background:#111827;
+    padding:15px;
+}
+
+.navbar a{
+    color:white;
+    margin-right:15px;
+    text-decoration:none;
+}
+
+h1,h2{
+    padding:20px;
+}
+
+/* GLOBAL */
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f6fb;
+    color:#022b7e;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* HERO */
+.hero{
+    padding:80px 0;
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.hero-card{
+    background:white;
+    color:#111;
+    padding:20px;
+    border-radius:12px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    padding:12px 20px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:8px;
+    margin-top:10px;
+}
+
+.btn-dark{
+    display:inline-block;
+    padding:12px 20px;
+    background:#6b6c6d;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+/* SECTIONS */
+.section{
+    padding:60px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+/* GRID CARDS */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card a{
+    display:inline-block;
+    margin-top:10px;
+    color:#2563eb;
+    text-decoration:none;
+}
+
+/* FEATURES */
+.features{
+    background:white;
+    padding:60px 0;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    text-align:center;
+}
+
+/* CTA */
+.cta{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:60px 0;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.hero-grid,
+.grid,
+.feature-grid{
+    grid-template-columns:1fr;
+}
+
+}
+
+body.dark{
+    background:#0f172a;
+    color:white;
+}
+
+body.dark .navbar{
+    background:rgba(0,0,0,0.8);
+}
+
+body.dark .nav-menu a{
+    color:#cbd5e1;
+}
+
+body.dark .nav-menu a.active{
+    background:#3b82f6;
+}

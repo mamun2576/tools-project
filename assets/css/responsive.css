@@ -1,0 +1,13 @@
+@media(max-width:768px){
+
+.nav-wrapper{
+    flex-direction:column;
+    gap:20px;
+}
+
+.nav-links{
+    flex-direction:column;
+    text-align:center;
+}
+
+}

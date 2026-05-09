@@ -1,0 +1,188 @@
+/* ===== GOOGLE FONT ===== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#161b36;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+
+    background:rgba(10,15,28,0.72);
+
+    backdrop-filter:blur(14px);
+
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+/* CONTAINER */
+
+.container{
+    width:92%;
+    max-width:1280px;
+
+    height:76px;
+
+    margin:auto;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* ===== LOGO ===== */
+
+.logo{
+    color:#ffffff;
+    text-decoration:none;
+
+    font-size:22px;
+    font-weight:700;
+
+    letter-spacing:-0.7px;
+}
+
+/* ===== MENU ===== */
+
+.nav-menu{
+    display:flex;
+    align-items:center;
+    gap:34px;
+}
+
+/* LINKS */
+
+.nav-menu a{
+    position:relative;
+
+    color:#94a3b8;
+    text-decoration:none;
+
+    font-size:14px;
+    font-weight:500;
+
+    transition:0.3s ease;
+}
+
+/* UNDERLINE EFFECT */
+
+.nav-menu a::after{
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-8px;
+
+    width:0%;
+    height:2px;
+
+    background:#3b82f6;
+
+    transition:0.3s;
+}
+
+/* HOVER */
+
+.nav-menu a:hover{
+    color:#ffffff;
+}
+
+.nav-menu a:hover::after{
+    width:100%;
+}
+
+/* ===== ACTIONS ===== */
+
+.nav-actions{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+/* THEME BUTTON */
+
+.theme-btn{
+    width:42px;
+    height:42px;
+
+    border:none;
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,0.05);
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:0.3s ease;
+}
+
+.theme-btn:hover{
+    background:#2563eb;
+}
+
+/* MOBILE BUTTON */
+
+.mobile-btn{
+    display:none;
+
+    border:none;
+    background:none;
+
+    color:white;
+
+    font-size:24px;
+
+    cursor:pointer;
+}
+
+/* ===== MOBILE ===== */
+
+@media(max-width:768px){
+
+.nav-menu{
+    position:absolute;
+
+    top:76px;
+    left:0;
+
+    width:100%;
+
+    background:#0f172a;
+
+    padding:24px;
+
+    display:none;
+
+    flex-direction:column;
+    align-items:flex-start;
+
+    gap:22px;
+
+    border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+.nav-menu.show{
+    display:flex;
+}
+
+.mobile-btn{
+    display:block;
+}
+
+}
